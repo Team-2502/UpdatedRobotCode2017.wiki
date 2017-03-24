@@ -1,5 +1,5 @@
 # Java
-We develop our code in java, to be able to do this on our macs we need java 1.8, this page will explain how to manually install JDK 1.8 onto a mac with restricted access.
+We develop our code in java, to be able to do this on our macs we need java 1.8, (Which is _**SOMETIMES**_ available on Self Service)this page will explain how to manually install JDK 1.8 onto a mac with restricted access.
 
 ## Pre-Setup
 For this we are going to need to be able to view hidden files and folders, to enable this option open `/Applications/Utilities/Terminal.app` and run the command `defaults write com.apple.finder AppleShowAllFiles YES`, once you have run that command you can close Terminal (`Cmd + Q`), then hold the `Alt/Option` key and right click on `Finder.app`, then select relaunch.

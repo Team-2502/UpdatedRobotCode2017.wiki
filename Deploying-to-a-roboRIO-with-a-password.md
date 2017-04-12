@@ -5,9 +5,13 @@ The first step is to edit build.properties. This build.properties is found in `$
 
 ## Step 2: Add the password
 Currently, line 5 should read
+
     adminPassword=
+
 Change it to read
+
     adminPassword=team2502
+
 This allows the deploy process to use the password to SSH into the roboRIO.
 
 ## What to do when Donovan removes the password
